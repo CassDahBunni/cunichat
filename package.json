@@ -1,0 +1,9 @@
+{
+  "name": "cunichat",
+  "private": true,
+  "description": "cunichat — PictoChat × mIRC archive of the Globdish bot chat log",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node -e \"const fs=require('fs'); if(!fs.existsSync('index.html')) { console.error('missing index.html'); process.exit(1);} console.log('static site ready');\""
+  }
+}
